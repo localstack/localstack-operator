@@ -4,6 +4,22 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.5.2] - 2026-12-02
+
+### Fixed
+
+* Security updates to fix
+    * CVE-2026-128085
+    * CVE-2026-97054
+* Updated dependencies
+    * go.opentelemetry.io/otel v1.47.0
+    * go.opentelemetry.io/otel/log v1.47.0
+    * go.opentelemetry.io/otel/metric v1.47.0
+    * go.opentelemetry.io/otel/sdk v1.47.0
+    * go.opentelemetry.io/otel/trace v1.47.0
+    * go.yaml.in/yaml/v3 v3.0.5
+    * stdlib v1.26.11
+
 ## [0.5.1] - 2026-10-28
 
 ### Fixed
@@ -237,6 +253,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Removed
 
+[0.5.2]: https://github.com/localstack/localstack-operator/compare/v0.5.1..v0.5.2
 [0.5.1]: https://github.com/localstack/localstack-operator/compare/v0.5.0..v0.5.1
 [0.5.0]: https://github.com/localstack/localstack-operator/compare/v0.4.18..v0.5.0
 [0.4.18]: https://github.com/localstack/localstack-operator/compare/v0.4.17..v0.4.18
