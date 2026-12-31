@@ -4,6 +4,24 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.5.6] - 2026-12-31
+
+### Fixed
+
+* Security updates to fix
+    * CVE-2026-162186
+    * CVE-2026-162188
+    * CVE-2026-162195
+* Updated dependencies
+    * cel.dev/expr v0.25.3
+    * github.com/cenkalti/backoff/v7 v7.0.3
+    * github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
+    * go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.48.0
+    * golang.org/x/exp v0.0.0-20261113113407-e3970619a1a4
+    * google.golang.org/genproto/googleapis/api v0.0.0-20261202194610-22e8acf14972
+    * google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972
+    * google.golang.org/grpc v1.85.0
+
 ## [0.5.4] - 2026-12-12
 
 ### Fixed
@@ -278,6 +296,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Removed
 
+[0.5.6]: https://github.com/localstack/localstack-operator/compare/v0.5.4..v0.5.6
 [0.5.4]: https://github.com/localstack/localstack-operator/compare/v0.5.3..v0.5.4
 [0.5.3]: https://github.com/localstack/localstack-operator/compare/v0.5.2..v0.5.3
 [0.5.2]: https://github.com/localstack/localstack-operator/compare/v0.5.1..v0.5.2
